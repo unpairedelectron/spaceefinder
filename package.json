@@ -5,12 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "dev:turbo": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "build": "prisma generate && next build --turbopack",
     "start": "next start",
     "lint": "eslint",
+    "postinstall": "prisma generate",
     "db:verify": "node verify-schema.js",
     "db:test": "node test-supabase.js",
-    "db:seed": "node -e \"console.log('⚠️  Please run the seed.sql file in Supabase SQL Editor:\\nhttps://supabase.com/dashboard/project/nbswydmgumljgucppvky/sql/new\\n\\nOr use: cat supabase/seed.sql | pbcopy (Mac) or type supabase\\\\seed.sql (Windows)')\""
+    "db:seed": "node -e \"console.log('⚠️  Please run the seed.sql file in Supabase SQL Editor:\\nhttps://supabase.com/dashboard/project/nbswydmgumljgucppvky/sql/new\\n\\nOr use: cat supabase\\\\seed.sql | pbcopy (Mac) or type supabase\\\\seed.sql (Windows)')\""
   },
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.2",
@@ -21,6 +22,7 @@
     "@supabase/ssr": "^0.7.0",
     "@supabase/supabase-js": "^2.75.0",
     "@upstash/redis": "^1.35.5",
+    "cloudinary": "^2.5.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.24",
     "lucide-react": "^0.545.0",
@@ -29,6 +31,7 @@
     "next-auth": "^4.24.11",
     "node-fetch": "^2.7.0",
     "openai": "^6.3.0",
+    "@prisma/client": "^6.5.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "swr": "^2.3.6",
@@ -43,6 +46,7 @@
     "dotenv": "^17.2.3",
     "eslint": "^9",
     "eslint-config-next": "15.5.4",
+    "prisma": "^6.5.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
