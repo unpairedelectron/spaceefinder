@@ -1,0 +1,49 @@
+{
+  "name": "safespacefinder",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:turbo": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "db:verify": "node verify-schema.js",
+    "db:test": "node test-supabase.js",
+    "db:seed": "node -e \"console.log('⚠️  Please run the seed.sql file in Supabase SQL Editor:\\nhttps://supabase.com/dashboard/project/nbswydmgumljgucppvky/sql/new\\n\\nOr use: cat supabase/seed.sql | pbcopy (Mac) or type supabase\\\\seed.sql (Windows)')\""
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.4.2",
+    "@googlemaps/js-api-loader": "^2.0.1",
+    "@mapbox/mapbox-gl-geocoder": "^5.1.2",
+    "@react-google-maps/api": "^2.20.7",
+    "@supabase/auth-helpers-nextjs": "^0.10.0",
+    "@supabase/ssr": "^0.7.0",
+    "@supabase/supabase-js": "^2.75.0",
+    "@upstash/redis": "^1.35.5",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.545.0",
+    "mapbox-gl": "^3.15.0",
+    "next": "15.5.4",
+    "next-auth": "^4.24.11",
+    "node-fetch": "^2.7.0",
+    "openai": "^6.3.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "swr": "^2.3.6",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^17.2.3",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
